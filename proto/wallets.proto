@@ -1,0 +1,13 @@
+syntax = "proto3";
+package wallets;
+service walletService{
+    rpc getWallet (walletRequest) returns (walletResponse);
+}
+message walletRequest{
+    int32 walletId = 1;
+}
+message walletResponse{
+    int32 walletId = 1;
+    string name = 2;
+    int32 balance = 3;
+}

@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package users;
+
+service userService{
+  rpc find (userRequest) returns (userResponse);
+}
+
+message userRequest{}
+
+message userResponse {
+  repeated User users = 1;
+}
+
+message User {
+  string id = 1;
+  string username = 2;
+  string email = 3;
+  string fullName = 4;
+  string phoneNumber = 5;
+}
